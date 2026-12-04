@@ -21,7 +21,4 @@
 
 ### Activity
 
-<p>
-  <img src="assets/langs.svg" alt="Most used languages" height="170">
-  <img src="https://streak-stats.demolab.com?user=Nave20&hide_border=true&border_radius=14&background=12141a&ring=ff5f45&fire=ffb21e&currStreakNum=f3f4f6&sideNums=f3f4f6&currStreakLabel=ffb21e&sideLabels=9aa3b2&dates=5d6573" alt="Contribution streak" height="170">
-</p>
+<img src="assets/activity.svg" alt="Most used languages and contribution streak" width="100%">
